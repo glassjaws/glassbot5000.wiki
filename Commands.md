@@ -1,6 +1,6 @@
 # Here are the current commands for the glassbot_5000
 
-## !commands
+## !bot_commands
 ### Returns a link to this page
 
 ***
