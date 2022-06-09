@@ -37,3 +37,8 @@
 
 ## !latest_video
 ### Returns a link and title of my latest YT video
+
+***
+
+## !goat
+### Be the goat!  Experience the goat!
